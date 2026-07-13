@@ -3,11 +3,22 @@ import sys
 import os
 
 def apply_custom_style():
-    """Injects core UI design styles to match the premium template."""
+    """Injects core UI design styles once per session to avoid re-injecting on every rerun."""
+    # Guard: only inject CSS once per browser session to prevent rerun flicker
+    if st.session_state.get("_css_injected"):
+        return
+    st.session_state["_css_injected"] = True
+
+    # Inject Google Fonts as a non-blocking <link> preload — NOT as @import inside <style>
+    st.markdown(
+        '<link rel="preconnect" href="https://fonts.googleapis.com">'
+        '<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>'
+        '<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">',
+        unsafe_allow_html=True
+    )
+
     st.markdown("""
         <style>
-        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
-
         /* Base Page Styles */
         .stApp {
             background-color: #FFFFFF;

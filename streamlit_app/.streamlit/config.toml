@@ -1,0 +1,17 @@
+[runner]
+# Prevent Streamlit from triggering an extra rerun on startup
+fastReruns = true
+enforceSerializableSessionState = false
+
+[browser]
+# Prevent auto-gathering usage stats which can add latency
+gatherUsageStats = false
+
+[client]
+# Disable the default toolbar (reduces DOM size)
+toolbarMode = "minimal"
+showErrorDetails = false
+
+[server]
+# Do not watch for file changes in production mode
+runOnSave = false
