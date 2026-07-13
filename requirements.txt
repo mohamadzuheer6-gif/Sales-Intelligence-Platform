@@ -1,0 +1,13 @@
+pandas
+numpy
+matplotlib
+seaborn
+statsmodels
+prophet
+xgboost
+scikit-learn
+streamlit
+plotly
+pypdf
+nbformat
+nbconvert

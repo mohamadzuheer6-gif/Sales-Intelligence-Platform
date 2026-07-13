@@ -1,0 +1,5 @@
+Cluster,Total_Sales,YoY_Growth_Rate,Sales_Volatility,AOV,Business Label,Reason
+0,167743.3625,46.338909756609354,5179.774809341252,1952.755423024892,"High Value, High Volatility",High average order value (> $1000) and substantial sales standard deviation.
+1,55331.8832125,19.95888192712577,909.1429745776164,134.0799411035109,"Low Volume, Stable Demand",Lower revenue contribution and low average order values.
+2,239495.78066666666,18.096484196385244,3489.056075309372,387.6729509867843,"High Volume, Stable Demand","Highest total sales revenue with stable, moderate order value."
+3,46420.308,192.8448427589537,1959.2900119674755,256.4657900552486,High Growth Demand,Extremely high average YoY sales growth rate exceeding 100%.
