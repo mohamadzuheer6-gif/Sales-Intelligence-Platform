@@ -164,11 +164,11 @@ def draw_sidebar(active_page):
         
         # Navigation Items (no emojis)
         nav_items = [
-            {"name": "Home", "path": "app.py"},
-            {"name": "Sales Overview", "path": "pages/1_Sales_Overview.py"},
-            {"name": "Forecast Explorer", "path": "pages/2_Forecast_Explorer.py"},
-            {"name": "Anomaly Report", "path": "pages/3_Anomaly_Report.py"},
-            {"name": "Demand Segments", "path": "pages/4_Product_Demand_Segments.py"}
+            {"name": "Home",             "path": "pages/home.py"},
+            {"name": "Sales Overview",   "path": "pages/1_Sales_Overview.py"},
+            {"name": "Forecast Explorer","path": "pages/2_Forecast_Explorer.py"},
+            {"name": "Anomaly Report",   "path": "pages/3_Anomaly_Report.py"},
+            {"name": "Demand Segments",  "path": "pages/4_Product_Demand_Segments.py"}
         ]
         
         for item in nav_items:
