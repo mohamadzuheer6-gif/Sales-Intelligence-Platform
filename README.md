@@ -1,5 +1,9 @@
 # Sales Intelligence Platform
 
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://sales-intelligence-zuheer.streamlit.app/)
+
+**Live App:** [https://sales-intelligence-zuheer.streamlit.app/](https://sales-intelligence-zuheer.streamlit.app/)
+
 An end-to-end sales analysis, forecasting, and demand segmentation platform built for multi-market retail operations. The system leverages advanced time-series modeling (Prophet), anomaly detection algorithms (Isolation Forest and Rolling Z-Score), and customer/product demand grouping models (K-Means and PCA projection) to deliver actionable corporate business insights.
 
 ---
