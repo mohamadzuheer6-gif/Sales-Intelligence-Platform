@@ -1,3 +1,23 @@
+[theme]
+# These colors are applied by Streamlit's frontend BEFORE Python runs.
+# This eliminates the flash of default Streamlit UI on startup and page switches.
+# Values must exactly match the dashboard CSS in style_loader.py.
+
+# Page background — matches .stApp { background-color: #FFFFFF }
+backgroundColor = "#FFFFFF"
+
+# Sidebar and secondary areas — matches [data-testid="stSidebar"] { background-color: #F8FAFC }
+secondaryBackgroundColor = "#F8FAFC"
+
+# Primary accent / button color — matches #2b5c8f used throughout
+primaryColor = "#2b5c8f"
+
+# Main text color — matches #0F172A used in headings
+textColor = "#0F172A"
+
+# Font family — matches 'Inter' loaded via Google Fonts
+font = "sans serif"
+
 [runner]
 # Prevent Streamlit from triggering an extra rerun on startup
 fastReruns = true
